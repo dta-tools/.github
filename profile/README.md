@@ -1,6 +1,6 @@
 # DTAtools - Design through analysis tools
 
-DTAtools is a software framework that facilities collaborative and decentralized design-through-analysis workflows.
+DTAtools is a software framework that facilities collaborative and decentralized design-through-analysis workflows. For an overview of the different components visit https://dta-tools.github.io/
 
 ## Main repositories
 
