@@ -1,3 +1,5 @@
+![Collaborative design through analysis: a central bridge digital twin with colored stress contours and slight deformation, a desktop view of the bridge in a real river landscape, tablet analysis, and a semi-transparent bridge volume with gold spline control points in the right-hand XR viewport.](banner.png)
+
 # DTAtools - Design through analysis tools
 
 DTAtools is a software framework that facilities collaborative and decentralized design-through-analysis workflows. For an overview of the different components visit https://dta-tools.github.io/
